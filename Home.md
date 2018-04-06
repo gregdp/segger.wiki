@@ -16,7 +16,7 @@ Highlights:
 * May 2017 - Paper in Science uses Segger to segment conformations of the [cardiac ryanodine receptor](https://www.ncbi.nlm.nih.gov/pubmed/28536302).
 * June 2016 - Poster on SGIV, a large virus with multiple icosahedral layers, segmented using Segger, presented at [Gordon Research Conference in Hong Kong](https://www.grc.org/programs.aspx?id=10866).
 * May 2016 - A paper in Nature on how [neurotransmitters](https://www.nature.com/nature/journal/v536/n7614/full/nature18961.html) work - nice segmentations using Segger.
-February 2016 - We published a paper on a new P22 virion asymmetric reconstruction, analyzed using Segger and [probabilistic modeling of fitted models](http://www.cell.com/biophysj/abstract/S0006-3495(15)02070-6).
+* February 2016 - We published a paper on a new P22 virion asymmetric reconstruction, analyzed using Segger and [probabilistic modeling of fitted models](http://www.cell.com/biophysj/abstract/S0006-3495(15)02070-6).
 * November 2015 - Segger was presented at the [NCMI 2015 Workshop](http://blake.bcm.edu/emanwiki/Ws2015).
 * October 2015 - Update to v.1.9.2 (in Chimera Daily Build Oct 20 or later) includes some new tools: radial segmentation (rSeg), loop modeling using segmented regions (SegLoop), probabilistic modeling from multiple flexible fitting results (ProMod). See tutorials below for more information on how to use them.
 * September 2015 - Segger is cited in a Nature paper on [eIF3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4719162/), where segmented densities are used for focused classification.
