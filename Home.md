@@ -1,0 +1,28 @@
+Welcome to the segger wiki!
+
+Segger is a tool for segmenting 3D density maps obtained using cryo-electron microscopy (CryoEM). It is a plugin for UCSF Chimera.
+
+* The main UI for Segger is the Segment Map dialog which can be launched from Tools - Volume Data.
+* The segmentation approach is based on watershed method, a non-parametric clustering technique related to mean-shift clustering. Unlike parametric techniques (e.g. k-means clustering), the number of clusters does not need to be known at the start. Also, the resulting regions are not dependent on any other input.
+* While this method produces many small regions in noisy and high-resolution maps, this is overcome by grouping of regions using scale-space filtering.
+* Grouping information is stored hierarchically, so grouped regions can be interactively ungrouped and regrouped to adjust the results.
+* The Fit to Segments dialog allows the use of segmentations to rigidly dock atomic structures into a density map, and can also show docking statistics such as Z-score for determining confidence of fit.
+* Segger was conceived and developed by Greg Pintilie, along with Ph.D. advisors at MIT, Dave Gossard, Jon King, and also Wah Chiu and his group then at Baylor College of Medicine (now at Stanford U.). It was released as Chimera plugin with help from Tom Goddard on the UCSF chimera team. See the publications below for more details.
+
+Highlights:
+
+* November 2017 - Paper in Nature uses Segger to segment proteins and RNA in a DNA-binding transcription complex.
+April 2017 - Paper in Elife on AAA+ unfoldase which cites Segger. Cryo-EM is shedding light on amazing molecular mechanisms.
+* May 2017 - Paper in Science uses Segger to segment conformations of the cardiac ryanodine receptor.
+* June 2016 - Poster on SGIV, a large virus with multiple icosahedral layers, segmented using Segger, presented at Gordon Research Conference in Hong Kong.
+* May 2016 - A paper in Nature on how neurotransmitters work - nice segmentations using Segger.
+February 2016 - We published a paper on a new P22 virion asymmetric reconstruction, analyzed using some new extensions in Segger (see below).
+* November 2015 - Segger was presented at the NCMI 2015 Workshop
+* October 2015 - Update to v.1.9.2 (in Chimera Daily Build Oct 20 or later) includes some new tools: radial segmentation (rSeg), loop modeling using segmented regions (SegLoop), probabilistic modeling from multiple flexible fitting results (ProMod).
+* September 2015 - Segger is cited in a Nature paper on eIF3, where segmented densities are used for focused classification.
+* March 2015 - We used Segger to segment a Nuclear Receptor complex. Challenging at low resolutions, had to use many maps and antibodies to identify various parts with certainty. PMC
+* June 2014 - Poster at Gordon Research Conference on Cryo-EM, Girona, Spain.
+* January 2013 - Paper introducing Segger is one of the top cited papers between 2009-2013 in Journal of Structural Biology. Number of citations now at ~150 and counting.
+* October 2013 - Segger presented at NCMI workshop on Cryo-EM methods.
+* August 2012 - Segger presented at The 6th Brazil School for Single Particle Cryo-EM, Socorro, Brazil.
+
