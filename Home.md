@@ -2,18 +2,18 @@ Welcome to the segger wiki!
 
 Segger is a tool for segmenting 3D density maps obtained using cryo-electron microscopy (CryoEM). It is a plugin for [UCSF Chimera](https://www.cgl.ucsf.edu/chimera/).
 
-* The main UI for Segger is the Segment Map dialog which can be launched from Tools - Volume Data.
+* The main UI for Segger is the **Segment Map** dialog which can be launched from Tools - Volume Data.
 * The segmentation approach is based on the [wathershed method](https://en.wikipedia.org/wiki/Watershed_(image_processing)), a non-parametric clustering technique related to [mean-shift clustering](https://en.wikipedia.org/wiki/Mean_shift). Unlike parametric techniques (e.g. k-means clustering), the number of clusters does not need to be known at the start. Also, the resulting regions are not dependent on any input other than the density map itself.
-* While this method produces many small regions in noisy and high-resolution maps, this is overcome by grouping of regions using scale-space filtering.
+* While this method produces many small regions in noisy and high-resolution maps, this is overcome by grouping of regions using [scale-space filtering](https://en.wikipedia.org/wiki/Scale_space).
 * Grouping information is stored hierarchically, so grouped regions can be interactively ungrouped and regrouped to adjust the results.
-* The Fit to Segments dialog allows the use of segmentations to rigidly dock atomic structures into a density map, and can also show docking statistics such as Z-score for determining confidence of fit.
-* Segger was conceived and developed by Greg Pintilie, along with Ph.D. advisors at MIT, Dave Gossard, Jon King, and also Wah Chiu and his group then at Baylor College of Medicine (now at Stanford U.). It was released as Chimera plugin with help from Tom Goddard on the UCSF chimera team. See the publications below for more details.
+* The **Fit to Segments** dialog (also under Tools - Volume Data) allows the use of segmentations to rigidly dock atomic structures into a density map, and can also show docking statistics such as Z-score for determining confidence of fit.
+* Segger was conceived and developed by Greg Pintilie, along with Ph.D. advisors at [MIT](http://web.mit.edu/), [Dave Gossard](http://meche.mit.edu/people/faculty/GOSSARD@MIT.EDU), [Jon King](https://biology.mit.edu/people/jonathan_king), and also [Wah Chiu](https://profiles.stanford.edu/wah-chiu) and his group. It was released as Chimera plugin with help from Tom Goddard on the UCSF chimera team. See the publications below for more details.
 
 Highlights:
 
-* November 2017 - Paper in Nature uses Segger to segment proteins and RNA in a DNA-binding transcription complex.
-April 2017 - Paper in Elife on AAA+ unfoldase which cites Segger. Cryo-EM is shedding light on amazing molecular mechanisms.
-* May 2017 - Paper in Science uses Segger to segment conformations of the cardiac ryanodine receptor.
+* November 2017 - Paper in Nature uses Segger to segment proteins and RNA in a [DNA-binding transcription complex](https://www.nature.com/articles/nature24658).
+* April 2017 - Paper in Elife on [AAA+ unfoldase](https://www.ncbi.nlm.nih.gov/pubmed/28390173) cites Segger. [Cryo-EM](http://people.csail.mit.edu/gdp/cryoem.html) is shedding light on amazing molecular mechanisms.
+* May 2017 - Paper in Science uses Segger to segment conformations of the [cardiac ryanodine receptor](https://www.ncbi.nlm.nih.gov/pubmed/28536302).
 * June 2016 - Poster on SGIV, a large virus with multiple icosahedral layers, segmented using Segger, presented at Gordon Research Conference in Hong Kong.
 * May 2016 - A paper in Nature on how neurotransmitters work - nice segmentations using Segger.
 February 2016 - We published a paper on a new P22 virion asymmetric reconstruction, analyzed using some new extensions in Segger (see below).
