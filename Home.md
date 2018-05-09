@@ -4,5 +4,5 @@ Segger is a tool for segmenting 3D density maps obtained using cryo-electron mic
 
 * [Overview](https://github.com/gregdp/segger/wiki/Overview)
 * [Highlights](https://github.com/gregdp/segger/wiki/Highlights)
-* [Tutorials](https://github.com/gregdp/segger/wiki/Tutorials)
+* [Documentation / Tutorials](https://github.com/gregdp/segger/wiki/Tutorials)
 
