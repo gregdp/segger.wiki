@@ -1,5 +1,7 @@
+[< Home](https://github.com/gregdp/segger/wiki/)
 
-Tutorials
+
+**Tutorials**
 
 1. [Segment Map](https://github.com/gregdp/segger/blob/master/tutorials/Segger%20Tutorial%201%20-%20Segment%20Map.pdf)
 2. [Fit to Segments](https://github.com/gregdp/segger/blob/master/tutorials/Segger%20Tutorial%202%20-%20Fit%20to%20Segments.pdf)
@@ -12,7 +14,7 @@ Tutorials
 
 
 
-Documentation at [UCSF Chimera](https://www.cgl.ucsf.edu/chimera/) site:
+**Documentation at [UCSF Chimera](https://www.cgl.ucsf.edu/chimera/) site:**
 
 * [Segment Map](https://www.cgl.ucsf.edu/chimera/docs/ContributedSoftware/segger/segment.html)
 * [Fit To Segments](http://www.cgl.ucsf.edu/chimera/1.5.1/docs/ContributedSoftware/segger/fitsegments.html)
