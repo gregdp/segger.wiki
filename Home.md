@@ -19,12 +19,13 @@ This paper describes the application of Segger, Extract, rSeg, SegLoop, and ProM
 G. Pintilie, W. Chiu.  
 Biopolymers, vol 97(9), Sep. 2012, pp. 742-60 [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/22696409)
 
-* Quantitative analysis of cryo-EM density map segmentation by watershed and scale-space filtering, and fitting of structures by alignment to regions 
-G. Pintilie, J. Zhang, T. Goddard, W. Chiu, D. Gossard
-Journal of Structural Biology, vol. 170, Jun. 2010, pp. 427-438. Pubmed, ScienceDirect
-Identifying Components in 3D Density Maps of Protein Nanomachines by Multi-scale Segmentation 
-G. Pintilie, J. Zhang, W. Chiu, D. Gossard
-In Life Science Systems and Applications Workshop, IEEE/NIH, pp. 44-47, 2009, IEEExplore DSpace
+* Quantitative analysis of cryo-EM density map segmentation by watershed and scale-space filtering, and fitting of structures by alignment to regions  
+G. Pintilie, J. Zhang, T. Goddard, W. Chiu, D. Gossard.  
+Journal of Structural Biology, vol. 170, Jun. 2010, pp. 427-438. [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/20338243).  
+
+* Identifying Components in 3D Density Maps of Protein Nanomachines by Multi-scale Segmentation  
+G. Pintilie, J. Zhang, W. Chiu, D. Gossard.  
+In Life Science Systems and Applications Workshop, IEEE/NIH, pp. 44-47, 2009, [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/20556220).  
 
 Examples:
 
