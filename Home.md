@@ -27,7 +27,9 @@ Journal of Structural Biology, vol. 170, Jun. 2010, pp. 427-438. [Pubmed](https:
 G. Pintilie, J. Zhang, W. Chiu, D. Gossard
 In Life Science Systems and Applications Workshop, IEEE/NIH, pp. 44-47, 2009, [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/20556220).  
 
-Examples:
+
+
+**Examples:**
 
 * [Gallery 1](http://people.csail.mit.edu/gdp/segger/segger_gallery.html)
 
