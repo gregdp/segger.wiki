@@ -19,3 +19,6 @@
 * [Segment Map](https://www.cgl.ucsf.edu/chimera/docs/ContributedSoftware/segger/segment.html)
 * [Fit To Segments](http://www.cgl.ucsf.edu/chimera/1.5.1/docs/ContributedSoftware/segger/fitsegments.html)
 
+
+
+[Report issues here](https://github.com/gregdp/segger/issues).
