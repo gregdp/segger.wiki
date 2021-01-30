@@ -1,5 +1,3 @@
-### Welcome to the Segger wiki!
-
 Segger is a tool for segmenting 3D density maps obtained using cryo-electron microscopy (CryoEM). 
 
 For <strong>technical details</strong> (and please cite :)
