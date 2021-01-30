@@ -37,10 +37,9 @@ Mode 2, by script:
 * (in the above, replace "C:\Users\greg\Chimera 1.14" with the directory where Chimera was installed)
 
 To run:
-1. Start Chimera*
+1. Start Chimera
 2. Start Segger: Tools -> Volume Data -> Segger
 3. See [more details and tutorials] (https://github.com/gregdp/segger/tree/master/tutorials)
 
-\* On Mac OS, an error message may be shown on first run after installing, see [here](https://www.santoshsrinivas.com/disable-gatekeeper-in-macos-sierra/) for solution.
 
 
