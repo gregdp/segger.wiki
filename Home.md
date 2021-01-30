@@ -1,7 +1,6 @@
 Segger is a tool for segmenting 3D density maps obtained using cryo-electron microscopy (CryoEM). 
 
 
-
 * How to <a href="https://github.com/gregdp/segger/wiki/Segger-Install">install the latest version</a>; (an older version is already included in Chimera, but may not have all the latest features and fixes).
 * [Tutorials](https://github.com/gregdp/segger/tree/master/tutorials)
 * [Report an issue or ask a question](https://github.com/gregdp/segger/issues)
