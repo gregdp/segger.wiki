@@ -8,7 +8,7 @@ Mode 1, without script:
 * On Windows, install to your home folder rather than to "Program Files". In the latter, the OS may not allow further modifications at a user level, i.e. adding this plugin.
 4. <a href="https://github.com/gregdp/segger/tree/master/download">Download</a> and unzip latest version of Segger.
 5. On a Mac, in Finder, navigate to the folder where Chimera was installed. Right click on 'Chimera', then select 'Show Package Contents'. Navigate to 'Contents', then 'Resources', then 'share' folder. Drag the unzipped 'Segger' folder to the 'share' folder. (Choose 'Replace' if there is an older one there already).
-6. On Windows or Linux, simply navigate to Chimera/share and drag the Segger folder there.
+6. On Windows or Linux, simply navigate to Chimera/share and drag the unzipped Segger folder there.
 7. Restart Chimera.
 
 
